@@ -24,5 +24,5 @@ async def cmd_start(message: Message):
 async def main():
     await dp.start_polling(bot)
 
-if name == "__main__":
+if name == "_main_":
     asyncio.run(main())
